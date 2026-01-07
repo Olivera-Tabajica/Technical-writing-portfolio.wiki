@@ -1,12 +1,12 @@
 # Technical Writing Portfolio
 
-Welcome to the Technical-writing-portfolio wiki!
+Welcome to my Technical Writing Portfolio Wiki.
 
-This wiki contains selected technical documentation samples created to demonstrate clear, structured, and maintainable documentation for software and engineering environments.
+This wiki contains selected technical documentation samples created to demonstrate clear, structured, and maintainable documentation practices applicable to software and engineering environments.
 
 ## What You Will Find Here
 
-The portfolio showcases examples of:
+The portfolio includes examples of:
 
 - Standard Operating Procedures (SOPs)
 - User-focused technical guides
@@ -14,15 +14,23 @@ The portfolio showcases examples of:
 - Process and workflow documentation
 - Terminology management and structured content organization
 
+## Documentation Approach
+
+All samples reflect professional technical writing principles:
+
+- Logical information architecture  
+- Concise and precise language  
+- Consistent style and terminology  
+- Audience-appropriate tone  
+- Maintainability and reusability  
+
 ## Confidentiality Compliance
 
-All content is anonymized and adapted to comply with confidentiality obligations.
-
+All portfolio content is anonymized and adapted from real-world documentation scenarios to comply with confidentiality and non-disclosure obligations.
 
 ---
 
 ## Documentation Samples
 
-- [Fiber Calendering Process – SOP](Fiber-Calendering-Process-–-SOP)
-
-- [Overhead Contact Line Voltage Testing – SOP](Overhead-Contact-Line-Voltage-Testing‐-SOP)
+- [Fiber Calendering Process – SOP](Fiber-Calendering-Process-SOP)
+- [Overhead Contact Line Voltage Testing – SOP](Overhead-Contact-Line-Voltage-Testing-SOP)
