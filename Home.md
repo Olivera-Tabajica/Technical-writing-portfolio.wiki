@@ -32,5 +32,5 @@ All portfolio content is anonymized and adapted from real-world documentation sc
 
 ## Documentation Samples
 
-- [Fiber Calendering Process – SOP](Fiber-Calendering-Process-SOP)
-- [Overhead Contact Line Voltage Testing – SOP](Overhead-Contact-Line-Voltage-Testing-SOP)
+- [Fiber Calendering Process – SOP](Fiber-Calendering-Process-–-SOP)
+- [Overhead Contact Line Voltage Testing – SOP](Overhead-Contact-Line-Voltage-Testing-–-SOP)
