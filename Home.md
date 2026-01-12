@@ -34,7 +34,9 @@ All portfolio content is anonymized and adapted from real-world documentation sc
 
 - [Fiber Calendering Process – SOP](Fiber-Calendering-Process-–-SOP)
 - [Overhead Contact Line Voltage Testing – SOP](Overhead-Contact-Line-Voltage-Testing‐-SOP)
-- [Logging into SEF-Beginner User Guide](Logging-into-SEF-–-Beginner-User-Guide)
+- [Logging into SEF-Beginner User Guide](Logging-into-SEF-Using-a-Qualified-Electronic-Certificate–-Beginner-User-Guide)
+- [Technical Terminology Glossary (CN–SR–EN)](Technical-Terminology-Glossary-(CN–SR–EN))
+
 
 ---
 
