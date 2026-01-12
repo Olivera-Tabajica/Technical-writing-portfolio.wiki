@@ -35,3 +35,10 @@ All portfolio content is anonymized and adapted from real-world documentation sc
 - [Fiber Calendering Process – SOP](Fiber-Calendering-Process-–-SOP)
 - [Overhead Contact Line Voltage Testing – SOP](Overhead-Contact-Line-Voltage-Testing‐-SOP)
 - [Logging into SEF-Beginner User Guide](Logging-into-SEF-–-Beginner-User-Guide)
+
+---
+
+**Contact:**  
+For questions or collaboration opportunities, feel free to contact me at:  [olivera.popovic@hotmail.com](mailto:olivera.popovic@hotmail.com)
+
+---
