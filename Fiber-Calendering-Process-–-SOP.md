@@ -9,6 +9,25 @@
 
 ---
 
+# Table of Contents
+1. [Purpose](#1-purpose)
+2. [Scope](#2-scope)
+3. [Definitions](#3-definitions)
+4. [Prerequisites](#4-prerequisites)
+5. [Process Overview](#5-process-overview)
+6. [Procedure](#6-procedure)
+   1. [Material Preparation](61-material-preparation)
+   2. [Equipment Setup](#62-equipment-setup)
+   3. [Material Feeding](#63-material-feeding)
+   4. [Calendering Operation](#64-calendering-operation)
+   5. [Output Handling](#65-output-handling)
+7. [Quality Control](#7-quality-control)
+8. [Safety Notes](#8-safety-notes)
+9. [Documentation and Traceability](#9-documentation-and-traceability)
+10. [Confidentiality Notice](#10-confidentiality-notice)
+
+---
+
 ## 1. Purpose
 
 This document defines the standard operating procedure for the fiber calendering process.  
