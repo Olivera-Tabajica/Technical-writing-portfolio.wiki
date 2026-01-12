@@ -6,13 +6,19 @@ This wiki contains selected technical documentation samples created to demonstra
 
 ## What You Will Find Here
 
-The portfolio includes examples of:
+The table below provides an overview of documentation types and representative samples included in this portfolio.
 
-- Standard Operating Procedures (SOPs)
-- User-focused technical guides
-- API-style reference documents
-- Process and workflow documentation
-- Terminology management and structured content organization
+
+
+| Documentation Type | Sample Documents |
+|--------------------|------------------|
+| **Standard Operating Procedures (SOPs)** | [Fiber Calendering Process – SOP](Fiber-Calendering-Process-–-SOP)<br>[Overhead Contact Line Voltage Testing – SOP](Overhead-Contact-Line-Voltage-Testing‐-SOP) |
+| **User-Focused Technical Guides** | [Logging into SEF – Beginner User Guide](Logging-into-SEF-Using-a-Qualified-Electronic-Certificate–-Beginner-User-Guide) |
+| **Process & Workflow Documentation** | [Construction Permitting Process – Workflow Documentation](Construction-Permitting-Process-–-Workflow-Documentation-(Serbia)) |
+| **Terminology Management** | [Technical Terminology Glossary (CN–SR–EN)](Technical-Terminology-Glossary-(CN–SR–EN)) |
+| **API-style reference documents** | []()|
+
+
 
 ## Documentation Approach
 
@@ -30,15 +36,6 @@ All portfolio content is anonymized and adapted from real-world documentation sc
 
 ---
 
-## Documentation Samples
-
-- [Fiber Calendering Process – SOP](Fiber-Calendering-Process-–-SOP)
-- [Overhead Contact Line Voltage Testing – SOP](Overhead-Contact-Line-Voltage-Testing‐-SOP)
-- [Logging into SEF-Beginner User Guide](Logging-into-SEF-Using-a-Qualified-Electronic-Certificate–-Beginner-User-Guide)
-- [Technical Terminology Glossary (CN–SR–EN)](Technical-Terminology-Glossary-(CN–SR–EN))
-
-
----
 
 **Contact:**  
 For questions or collaboration opportunities, feel free to contact me at:  [olivera.popovic@hotmail.com](mailto:olivera.popovic@hotmail.com)
