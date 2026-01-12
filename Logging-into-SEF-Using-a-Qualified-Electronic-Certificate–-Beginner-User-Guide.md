@@ -114,8 +114,8 @@ If problems persist, contact your system administrator or certificate issuer.
 ## Notice
 
 > This guide is a simplified technical document created for portfolio demonstration purposes.  
-> It summarizes publicly available SEF login workflows using a qualified electronic certificate to showcase user-focused technical writing.  
-> For full official instructions, refer to:  
-> https://www.efaktura.gov.rs/view_file.php?file_id=314
 
-> No real credentials or sensitive organizational data are included.
+> It summarizes publicly available SEF login workflows using a qualified electronic certificate to showcase user-focused technical writing.
+
+> For full and up-to-date instructions, please refer to the official documentation published by the Serbian Ministry of Finance on the SEF portal.
+
