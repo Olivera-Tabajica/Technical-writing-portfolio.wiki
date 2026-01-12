@@ -70,13 +70,6 @@ This glossary covers terminology related to:
 
 ---
 
-## Notes
-
-- This glossary represents a **selected extract** of a larger terminology set  
-
-
----
-
 ## Notice
 
 > This glossary is created for portfolio demonstration purposes.  
