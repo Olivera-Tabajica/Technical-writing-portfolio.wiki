@@ -16,7 +16,6 @@ The table below provides an overview of documentation types and representative s
 | **User-Focused Technical Guides** | [Logging into SEF – Beginner User Guide](Logging-into-SEF-Using-a-Qualified-Electronic-Certificate–-Beginner-User-Guide) |
 | **Process & Workflow Documentation** | [Construction Permitting Process – Workflow Documentation](Construction-Permitting-Process-–-Workflow-Documentation-(Serbia)) |
 | **Terminology Management** | [Technical Terminology Glossary (CN–SR–EN)](Technical-Terminology-Glossary-(CN–SR–EN)) |
-| **API-style reference documents** | []()|
 
 
 
