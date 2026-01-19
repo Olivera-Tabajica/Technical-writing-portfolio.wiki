@@ -2,8 +2,7 @@
 # Technical Terminology Glossary – Rail & Power Infrastructure
 
 **Document Type:** Terminology Management / Reference  
-**Domain:** Railway Infrastructure, Power Supply Systems  
-**Geographical Scope:** —  
+**Domain:** Railway Infrastructure, Power Supply Systems    
 **Format:** Markdown  
 **Audience:** Technical Writers, Translators, Engineers, Project Teams  
 **Status:** Portfolio Sample  
