@@ -3,8 +3,36 @@
 **Document Type:** Process & Workflow Documentation  
 **Domain:** Urban Planning and Construction Permitting  
 **Geographical Scope:** Serbia (Generalized)  
+**Format:** Markdown  
 **Audience:** Project Investors, Project Managers, Technical Writers  
 **Status:** Portfolio Sample  
+
+
+## Table of Contents
+
+1. [Overview](#overview)
+2. [Scope](#scope)
+3. [Preconditions](#preconditions)
+4. [Documentation Workflow](#documentation-workflow)
+   - [1. Location Information](#1-location-information)
+   - [2. Conceptual Design](#2-conceptual-design)
+   - [3. Location Conditions](#3-location-conditions)
+   - [4. Design for Construction Permit](#4-design-for-construction-permit)
+   - [5. Design Technical Review](#5-design-technical-review)
+   - [6. Proof of Property Rights](#6-proof-of-property-rights)
+   - [7. Construction Land Development Contribution](#7-construction-land-development-contribution)
+   - [8. Construction Permit](#8-construction-permit)
+   - [9. Registration of Construction Works](#9-registration-of-construction-works)
+   - [10. Foundation Survey Report](#10-foundation-survey-report)
+   - [11. Structure Survey Report](#11-structure-survey-report)
+   - [12. Technical Inspection](#12-technical-inspection)
+   - [13. Occupancy Permit](#13-occupancy-permit)
+   - [14. Infrastructure Connection](#14-infrastructure-connection)
+   - [15. Cadastre Registration](#15-cadastre-registration)
+5. [Workflow Flowchart](#workflow-flowchart)
+6. [Handling of Rejected Submissions](#handling-of-rejected-submissions)
+7. [Summary](#summary)
+8. [Notice](#notice)
 
 ---
 
@@ -67,7 +95,7 @@ Location Information document
 
 ---
 
-### 2. Conceptual Design (Idejno rešenje)
+### 2. Conceptual Design
 
 **Summary:**  
 Defines the basic architectural and functional concept of the planned building.
@@ -81,7 +109,7 @@ Conceptual Design documentation
 
 ---
 
-### 3. Location Conditions (Lokacijski uslovi)
+### 3. Location Conditions
 
 **Summary:**  
 Defines urban and technical conditions required for permit-level design.
