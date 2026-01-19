@@ -1,317 +1,313 @@
+# Construction Permitting Process – Investor Documentation Workflow (Serbia)
 
-
----
-
-# Construction Permitting Process – Workflow Documentation (Serbia)
-
-**Document Type:** Process & Workflow Documentation 
-
-**Domain:** Urban Planning and Construction Permitting 
-
-**Geographical Scope:** Serbia (Generalized) 
-
-**Audience:** Technical Writers, Engineers, Project Managers 
-
-**Status:** Portfolio Sample
+**Document Type:** Process & Workflow Documentation  
+**Domain:** Urban Planning and Construction Permitting  
+**Geographical Scope:** Serbia (Generalized)  
+**Audience:** Project Investors, Project Managers, Technical Writers  
+**Status:** Portfolio Sample  
 
 ---
 
-## 1. Overview
+## Overview
 
-This document describes the end-to-end workflow for obtaining construction permits in Serbia, from initial location assessment to final occupancy approval.
+This document describes the construction permitting workflow **from the investor’s documentation perspective**.  
 
-The process is regulated by national planning and construction legislation and involves multiple procedural stages, documents, and responsible parties.
+It outlines the formal documents, mandatory registrations, and regulatory control points required to progress a construction project from planning to occupancy approval in Serbia.
 
----
-
-## 2. Scope
-
-This workflow covers:
-
-* Pre-construction planning documentation
-* Urban and technical approval stages
-* Permit issuance
-* Construction initiation
-* Final technical review and occupancy approval
-
-Out of scope:
-
-* Design details of individual technical projects
-* Contractor execution procedures
+The document represents investor-facing documentation within the unified permitting procedure and does not cover contractor execution records.
 
 ---
 
-## 3. Actors and Roles
+## Scope
 
-The following roles participate in the process:
+This document defines the scope of investor-managed documentation within the construction permitting workflow.
 
-* **Investor** – initiates requests and finances construction
-* **Designer / Project Engineer** – prepares technical documentation
-* **Licensed Surveyor** – provides geodetic documentation
-* **Technical Review Body** – performs technical control
-* **Competent Authority** – issues permits and approvals
-* **Cadastre Authority** – registers property and building data
+Included:
+
+- Pre-construction planning documentation  
+- Urban and technical approvals  
+- Construction permit issuance  
+- Registration of construction works  
+- Mandatory foundation and structure survey registrations  
+- Technical inspection and occupancy approval  
+- Infrastructure connection approvals  
+- Cadastre registration  
+
+Excluded:
+
+- Documentation prepared by the main contractor during construction, including execution plans, site logs, certificates of conformity, quality control records, safety documentation, and internal reports  
+- Daily construction supervision and site management records  
+- Construction methodologies and contractor operational procedures  
 
 ---
 
-## 4. Preconditions
+## Preconditions
 
-Before initiating the permitting workflow:
-
-* A cadastral parcel must exist
-* The parcel must be eligible for construction under planning regulations
-* Urban planning documentation must be in force for the location
+- A registered cadastral parcel exists  
+- Valid urban planning documentation is in force  
+- Construction is permitted for the parcel  
 
 ---
 
-## 5. Main Workflow
+## Documentation Workflow
 
-### Step 1 – Location Information
+### 1. Location Information
 
-**Purpose:**
-To inform interested parties about construction possibilities and limitations for a specific cadastral parcel.
+**Summary:**  
+Provides preliminary, non-binding information on construction possibilities for a cadastral parcel.
 
-**Key characteristics:**
+**Steps:**  
+- Request is submitted by an interested party  
+- Required administrative fees are paid  
+- The competent authority reviews applicable planning documentation  
+- Informational data is issued  
 
-* Informational document
-* Can be requested by any legal or natural person
-* Does not require proof of ownership
-* Not mandatory for permit application
-
-**Output:**
+**Result:**  
 Location Information document
 
 ---
 
-### Step 2 – Conceptual Design (Idejno Rešenje)
+### 2. Conceptual Design (Idejno rešenje)
 
-**Purpose:**
-To define the basic concept of the planned building for obtaining location conditions.
+**Summary:**  
+Defines the basic architectural and functional concept of the planned building.
 
-**Includes:**
+**Steps:**  
+- Conceptual documentation is prepared  
+- Basic parameters and parcel positioning are defined  
 
-* Building purpose and size
-* Gross floor area (BRGP)
-* Building position on the parcel
-* Infrastructure connections
-
-**Output:**
+**Result:**  
 Conceptual Design documentation
 
 ---
 
-### Step 3 – Location Conditions (Lokacijski Uslovi)
+### 3. Location Conditions (Lokacijski uslovi)
 
-**Purpose:**
-To define all urban and technical conditions required for detailed design.
+**Summary:**  
+Defines urban and technical conditions required for permit-level design.
 
-**Inputs:**
+**Steps:**  
+- Conceptual Design is submitted  
+- Required administrative fees are paid  
+- The competent authority issues conditions based on planning rules  
 
-* Conceptual Design
-* Cadastral-topographic plan
-* Administrative request and fees
-
-**Key rules:**
-
-* Multiple location conditions may be issued for different design solutions
-* Validity period: **12 months**
-
-**Output:**
-Location Conditions document
+**Result:**  
+Location Conditions document (valid 12 months)
 
 ---
 
-### Step 4 – Design for Construction Permit
+### 4. Design for Construction Permit
 
-**Purpose:**
-To prepare technical documentation required for a construction permit.
+**Summary:**  
+Formal technical documentation prepared in accordance with Location Conditions.
 
-**Content depends on building category:**
+**Steps:**  
+- Design scope is determined by building category  
+- Required technical documentation is prepared  
 
-* Category A – simple structures
-* Categories B, V, G – increasing complexity
-
-**Typical components:**
-
-* Main project volume
-* Architectural and technical designs
-* Required technical reports and studies
-
-**Output:**
+**Result:**  
 Design for Construction Permit
 
 ---
 
-### Step 5 – Technical Review
+### 5. Design Technical Review
 
-**Purpose:**
-To verify compliance of the project with:
+**Summary:**  
+Verifies compliance of permit documentation with regulations and standards.
 
-* Location conditions
-* Applicable laws and standards
+**Steps:**  
+- Documentation is reviewed by a licensed body  
+- Corrections are requested if needed  
 
-**If non-compliance is identified:**
-
-* A correction report is issued
-* Project revisions are required
-
-**Output:**
-Technical Review Report
+**Result:**  
+Design Technical Review Report
 
 ---
 
-### Step 6 – Extract from Design Documentation
+### 6. Proof of Property Rights
 
-**Purpose:**
-To enable efficient administrative verification for permit issuance.
+**Summary:**  
+Confirms legal rights over the construction land.
 
-**Includes:**
+**Steps:**  
+- Ownership or usage rights are documented  
+- Proof is submitted with the permit application  
 
-* Core project data
-* Compliance statements
-* Technical review confirmation
-
-**Output:**
-Extract from Design for Construction Permit
+**Result:**  
+Proof of property rights
 
 ---
 
-### Step 7 – Property Rights Resolution
+### 7. Construction Land Development Contribution
 
-**Purpose:**
-To confirm legal rights over the construction land.
+**Summary:**  
+Settles statutory infrastructure development contributions.
 
-**Key rule:**
+**Steps:**  
+- Contribution amount is calculated  
+- Payment is completed  
 
-* Required **only at the construction permit stage**, not earlier
-
-**Output:**
-Proof of land ownership or usage rights
-
----
-
-### Step 8 – Construction Land Development Contribution
-
-**Purpose:**
-To cover infrastructure development costs.
-
-**Key points:**
-
-* Paid by the investor
-* Payment required before construction start
-* May be paid in installments
-
-**Output:**
+**Result:**  
 Payment confirmation
 
 ---
 
-### Step 9 – Construction Permit Issuance
+### 8. Construction Permit
 
-**Purpose:**
-To formally approve construction.
+**Summary:**  
+Formal approval to execute construction works.
 
-**Validity period:**
+**Steps:**  
+- Complete documentation is submitted  
+- Required administrative fees are paid  
+- The competent authority issues the permit  
 
-* **2 years**
-
-**Output:**
-Construction Permit
-
----
-
-### Step 10 – Construction Works Registration
-
-**Purpose:**
-To officially notify authorities of construction start.
-
-**Inputs:**
-
-* Payment confirmations
-* Environmental approvals (if applicable)
-
-**Authority action:**
-
-* Notifies construction inspection
-* Confirms registration within **5 working days**
-
-**Output:**
-Confirmed Construction Works Registration
+**Result:**  
+Construction Permit (valid 2 years)
 
 ---
 
-### Step 11 – Technical Inspection
+### 9. Registration of Construction Works
 
-**Purpose:**
-To verify that construction complies with the permit and technical regulations.
+**Summary:**  
+Official notification of construction start.
 
-**Rules:**
+**Steps:**  
+- Investor submits construction start notice  
+- The competent authority notifies construction inspection  
 
-* Mandatory for all buildings except Category A
-* Category A requires only a compliance statement
-
-**Output:**
-Technical Inspection Report
+**Result:**  
+Confirmed construction works registration
 
 ---
 
-### Step 12 – Occupancy Permit
+### 10. Foundation Survey Report
 
-**Purpose:**
-To approve the building for use.
+**Summary:**  
+Mandatory registration confirming that foundation works were executed in accordance with the approved construction permit.
 
-**Inputs may include:**
+**Steps:**  
+- Foundation works are completed  
+- A geodetic survey of the foundations is performed  
+- The registration is submitted to the competent authority  
+- Required administrative fees are paid  
 
-* Technical inspection report
-* As-built documentation
-* Geodetic surveys
-* Energy performance certificate
+**Result:**  
+Foundation Survey Confirmation
 
-**Post-approval actions:**
 
-* Parcel consolidation (if applicable)
-* Registration in cadastre
+---
 
-**Output:**
+### 11. Structure Survey Report
+
+**Summary:**  
+Mandatory registration confirming compliance of the completed load-bearing structure with the approved documentation.
+
+**Steps:**  
+- Structural works are completed (up to roof level)  
+- A geodetic survey of the structure is performed  
+- The registration is submitted to the competent authority  
+- Required administrative fees are paid  
+
+**Result:**  
+Structure Survey Confirmation
+
+
+---
+
+### 12. Technical Inspection
+
+**Summary:**  
+Final verification of compliance with the construction permit and technical regulations.
+
+**Steps:**  
+- Inspection commission is appointed  
+- Documentation and constructed object are reviewed  
+
+**Result:**  
+Technical Inspection Report or Compliance Statement
+
+---
+
+### 13. Occupancy Permit
+
+**Summary:**  
+Approval for use of the completed building.
+
+**Steps:**  
+- Inspection results are submitted  
+- Required administrative fees are paid  
+- The competent authority issues occupancy approval  
+
+**Result:**  
 Occupancy Permit
 
 ---
 
-## 6. Postconditions
+### 14. Infrastructure Connection
 
-After successful completion of the workflow:
+**Summary:**  
+Enables connection to public utility networks.
 
-* The building is legally approved for use
-* Ownership and building data are registered
-* The object may be connected to infrastructure networks
+**Steps:**  
+- Approved documentation is submitted to utility providers  
+- Required administrative fees are paid  
 
----
-
-## 7. Related Documentation
-
-* User-focused guides for individual permit steps
-* Technical project documentation
-* Terminology glossary
+**Result:**  
+Approved connection documentation
 
 ---
 
+### 15. Cadastre Registration
 
-## Workflow Diagram
+**Summary:**  
+Registers the completed building and ownership data.
 
-The following diagram illustrates the end-to-end construction permitting workflow, from initial location assessment to final occupancy approval.  
-It highlights key decision points, approval stages, and mandatory regulatory steps.
+**Steps:**  
+- Occupancy permit and geodetic data are submitted  
+- Required administrative fees are paid  
+- Cadastre updates official records  
 
+**Result:**  
+Cadastre registration confirmation
 
-![Construction Permitting Workflow](https://raw.githubusercontent.com/Olivera-Tabajica/Technical-writing-portfolio/main/mermaid-diagram-2026-01-12-142953.png)
+---
+
+## Workflow Flowchart
+
+The diagram below provides a visual representation of the investor documentation workflow and key regulatory control points.
+
+This flowchart was created for portfolio demonstration purposes.  
+The visual layout was prepared using **Canva**.
+
+![Construction Permitting Workflow](https://raw.githubusercontent.com/Olivera-Tabajica/Technical-writing-portfolio/main/Flowchart-%20Construction%20Documents.png)
 
 
 ---
 
-## 8. Notice
+## Handling of Rejected Submissions
 
-> This document is a generalized workflow representation created for portfolio demonstration purposes.
-> It is based on publicly available information and does not replace official legal documentation.
+If a submission is rejected at any stage of the permitting workflow:
+
+- Identified non-compliances or deficiencies must be addressed  
+- Documentation is revised and aligned with regulatory requirements  
+- The corrected documentation is resubmitted to the competent authority  
+- The process continues from the same procedural stage until compliance is confirmed  
+
+Rejection does not terminate the process but represents a corrective loop within the unified permitting procedure.
 
 ---
 
+## Summary
 
+This document presents the construction permitting workflow from the investor’s documentation perspective.  
+
+It lists the documents, registrations, and procedural stages involved in progressing a construction project from initial planning through permit issuance, construction phase registrations, technical inspection, and final cadastre registration.
+
+The scope is limited to investor-managed documentation within the unified permitting procedure and excludes contractor execution and site-level documentation.
+
+---
+
+## Notice
+
+> This document is a generalized workflow representation created for portfolio demonstration purposes and does not replace official legal or regulatory documentation.
