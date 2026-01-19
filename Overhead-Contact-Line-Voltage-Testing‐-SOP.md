@@ -34,16 +34,6 @@
 
 ---
 
-## Terminology Note
-
-This document uses standardized terminology aligned with the project glossary to ensure consistent and clear technical communication.
-
-Definitions and multilingual term mappings (Chinese–Serbian–English) are maintained in the project glossary and referenced where applicable.
-
-**See the [Technical Terminology Glossary (CN–SR–EN)](https://github.com/Olivera-Tabajica/Technical-writing-portfolio/wiki/Technical-Terminology-Glossary-(CN%E2%80%93SR%E2%80%93EN)) for definitions and standardized usage.**
-
----
-
 ## 1. Purpose
 
 This document defines the standard method for conducting trial voltage testing of an overhead railway contact line after reconstruction or major maintenance work.  
