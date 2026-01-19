@@ -2,7 +2,7 @@
 # Fiber Calendering Process
 
 **Document Type:** Standard Operating Procedure (SOP)  
-**Domain:** Manufacturing / Process Engineering (Generalized)  
+**Domain:** Manufacturing / Process Engineering (Tyre and Rubber Industry – Generalized)  
 **Format:** Markdown  
 **Audience:** Engineering and Operations Personnel  
 **Status:** Portfolio Sample  
