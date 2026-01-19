@@ -1,37 +1,37 @@
 ---
-# Fiber Calendering Process  
-*Standard Operating Procedure (SOP)*
+# Fiber Calendering Process
 
 **Document Type:** Standard Operating Procedure (SOP)  
 **Domain:** Manufacturing / Process Engineering (Generalized)  
 **Format:** Markdown  
+**Audience:** Engineering and Operations Personnel  
 **Status:** Portfolio Sample  
 
----
+## Table of Contents
 
-# Table of Contents
 1. [Purpose](#1-purpose)
 2. [Scope](#2-scope)
 3. [Definitions](#3-definitions)
 4. [Prerequisites](#4-prerequisites)
 5. [Process Overview](#5-process-overview)
 6. [Procedure](#6-procedure)
-   1. [Material Preparation](#61-material-preparation)
-   2. [Equipment Setup](#62-equipment-setup)
-   3. [Material Feeding](#63-material-feeding)
-   4. [Calendering Operation](#64-calendering-operation)
-   5. [Output Handling](#65-output-handling)
+   - [6.1 Material Preparation](#61-material-preparation)
+   - [6.2 Equipment Setup](#62-equipment-setup)
+   - [6.3 Material Feeding](#63-material-feeding)
+   - [6.4 Calendering Operation](#64-calendering-operation)
+   - [6.5 Output Handling](#65-output-handling)
 7. [Quality Control](#7-quality-control)
 8. [Safety Notes](#8-safety-notes)
 9. [Documentation and Traceability](#9-documentation-and-traceability)
 10. [Confidentiality Notice](#10-confidentiality-notice)
+
 
 ---
 
 ## 1. Purpose
 
 This document defines the standard operating procedure for the fiber calendering process.  
-The objective is to ensure consistent output quality, stable process execution, and safe operation.
+The objective is to ensure consistent output quality, stable process execution, and safe operation of the calendering equipment.
 
 ---
 
@@ -54,11 +54,11 @@ It is intended for operators, technicians, and process engineers involved in mat
 
 Before starting the process, ensure the following conditions are met:
 
-- Equipment is powered on and operational
-- Safety guards and emergency stop mechanisms are functional
-- Input material meets defined specifications
-- Work area is clean and free of obstructions
-- Required personal protective equipment (PPE) is worn
+- Verify that equipment is powered on and operational
+- Verify that safety guards and emergency stop mechanisms are functional
+- Verify that input material meets defined specifications
+- Verify that work area is clean and free of obstructions
+- Verify that required personal protective equipment (PPE) is worn
 
 ---
 
@@ -106,7 +106,7 @@ The fiber calendering process consists of the following stages:
 
 - Maintain continuous and stable operation throughout the process.
 - Observe material behavior during compression and surface treatment.
-- Adjust parameters only if deviations are detected and in accordance with approved guidelines.
+- Adjust parameters only if deviations are detected and in accordance with approved operating guidelines.
 
 ---
 
