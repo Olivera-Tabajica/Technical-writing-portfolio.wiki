@@ -1,11 +1,36 @@
-# Overhead Contact Line Voltage Testing  
-*Standard Operating Procedure (SOP)*
+# Overhead Contact Line Voltage Testing
 
-**Document Type:** Standard Operating Procedure  
+**Document Type:** Standard Operating Procedure (SOP)  
 **Domain:** Railway Electrical Infrastructure (Generalized)  
 **Format:** Markdown  
-**Intended Audience:** Authorized Operators and Engineering Personnel  
+**Audience:** Authorized Operators and Engineering Personnel  
 **Status:** Portfolio Sample  
+
+## Table of Contents
+
+1. [Purpose](#1-purpose)
+2. [Scope](#2-scope)
+3. [Prerequisites](#3-prerequisites)
+4. [Definitions](#4-definitions)
+5. [Responsibilities](#5-responsibilities)
+   - [5.1 Operators](#51-operators)
+   - [5.2 Supervising Engineer](#52-supervising-engineer)
+   - [5.3 Observers](#53-observers)
+6. [Safety Requirements](#6-safety-requirements)
+7. [Procedure](#7-procedure)
+   - [7.1 Initial On-Site Inspection](#71-initial-on-site-inspection)
+   - [7.2 Preparation for Testing](#72-preparation-for-testing)
+   - [7.3 Voltage Switch-On Test](#73-voltage-switch-on-test)
+   - [7.4 Continuity Verification](#74-continuity-verification)
+   - [7.5 Fault Handling](#75-fault-handling)
+   - [7.6 Testing in Confined Areas](#76-testing-in-confined-areas)
+8. [Post-Test Actions](#8-post-test-actions)
+   - [8.1 Successful Test](#81-successful-test)
+   - [8.2 Unsuccessful Test](#82-unsuccessful-test)
+9. [Documentation](#9-documentation)
+10. [Terminology Note](#10-terminology-note)
+11. [Confidentiality Notice](#11-confidentiality-notice)
+
 
 ---
 
@@ -204,7 +229,18 @@ All voltage testing activities must be recorded:
 
 ---
 
-## 10. Confidentiality Notice
+## 10. Terminology Note
+
+This document uses standardized terminology aligned with the project glossary to ensure consistent and clear technical communication.
+
+Definitions and multilingual term mappings (Chinese–Serbian–English) are maintained in the project glossary and referenced where applicable.
+
+**See the [Technical Terminology Glossary (CN–SR–EN)](https://github.com/Olivera-Tabajica/Technical-writing-portfolio/wiki/Technical-Terminology-Glossary-(CN%E2%80%93SR%E2%80%93EN)) for definitions and standardized usage.**
+
+---
+
+
+## 11. Confidentiality Notice
 
 > This SOP is provided for portfolio demonstration purposes only.  
 > All descriptions and procedures are generalized and anonymized to comply with confidentiality and non-disclosure obligations.  
