@@ -1,15 +1,22 @@
+ 
 # Technical Terminology Glossary – Rail & Power Infrastructure
 
 **Document Type:** Terminology Management / Reference  
-
 **Domain:** Railway Infrastructure, Power Supply Systems  
+**Geographical Scope:** —  
+**Format:** Markdown  
+**Audience:** Technical Writers, Translators, Engineers, Project Teams  
+**Status:** Portfolio Sample  
 
 **Languages:** Chinese (CN) → Serbian (SR) → English (EN)  
-
-**Audience:** Technical Writers, Translators, Engineers, Project Teams  
-
-**Status:** Portfolio Sample  
  
+## Table of Contents
+
+1. [Purpose](#purpose)
+2. [Scope](#scope)
+3. [Terminology List (Selected Sample)](#terminology-list-selected-sample)
+4. [Terminology Usage Rules](#terminology-usage-rules)
+5. [Notice](#notice)
 
 ---
 
@@ -18,7 +25,7 @@
 This glossary defines key technical terms used in railway infrastructure and power supply projects.  
 Its purpose is to ensure **terminology consistency**, **cross-team understanding**, and **accurate technical communication** across multilingual technical documentation.
 
-The terminology presented here is curated from real project documentation and adapted for portfolio demonstration.
+The terminology presented here is curated from real project documentation and adapted for portfolio demonstration purposes.
 
 ---
 
@@ -57,7 +64,7 @@ This glossary covers terminology related to:
 | 隔离开关 | Rastavljač | Disconnect switch | Electrical | Switch used to isolate electrical circuits. |
 | 断路器 | Automatski prekidač | Circuit breaker | Electrical | Device that interrupts electrical current under fault conditions. |
 | 热滑试验 | Probna vožnja pod naponom | Hot Sliding  Test | Testing | Test run performed with energized overhead line. |
-| 冷滑试验 | Probna vožnja bez napona | [Cold Sliding Test | Testing | Test run performed without electrical power applied. |
+| 冷滑试验 | Probna vožnja bez napona | Cold Sliding Test | Testing | Test run performed without electrical power applied. |
 
 
 ---
