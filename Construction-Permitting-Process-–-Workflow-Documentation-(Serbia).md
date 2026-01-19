@@ -25,9 +25,9 @@
    - [9. Registration of Construction Works](#9-registration-of-construction-works)
    - [10. Foundation Survey Report](#10-foundation-survey-report)
    - [11. Structure Survey Report](#11-structure-survey-report)
-   - [12. Technical Inspection](#12-technical-inspection)
-   - [13. Occupancy Permit](#13-occupancy-permit)
-   - [14. Infrastructure Connection](#14-infrastructure-connection)
+   - [12. Infrastructure Connection](#12-infrastructure-connection)
+   - [13. Technical Inspection](#13-technical-inspection)
+   - [14. Occupancy Permit](#14-occupancy-permit)
    - [15. Cadastre Registration](#15-cadastre-registration)
 5. [Workflow Flowchart](#workflow-flowchart)
 6. [Handling of Rejected Submissions](#handling-of-rejected-submissions)
@@ -243,7 +243,22 @@ Structure Survey Confirmation
 
 ---
 
-### 12. Technical Inspection
+
+### 12. Infrastructure Connection
+
+**Summary:**  
+Enables connection to public utility networks.
+
+**Steps:**  
+- Approved documentation is submitted to utility providers  
+- Required administrative fees are paid  
+
+**Result:**  
+Approved connection documentation
+
+---
+
+### 13. Technical Inspection
 
 **Summary:**  
 Final verification of compliance with the construction permit and technical regulations.
@@ -257,7 +272,7 @@ Technical Inspection Report or Compliance Statement
 
 ---
 
-### 13. Occupancy Permit
+### 14. Occupancy Permit
 
 **Summary:**  
 Approval for use of the completed building.
@@ -272,19 +287,6 @@ Occupancy Permit
 
 ---
 
-### 14. Infrastructure Connection
-
-**Summary:**  
-Enables connection to public utility networks.
-
-**Steps:**  
-- Approved documentation is submitted to utility providers  
-- Required administrative fees are paid  
-
-**Result:**  
-Approved connection documentation
-
----
 
 ### 15. Cadastre Registration
 
@@ -306,9 +308,10 @@ Cadastre registration confirmation
 The diagram below provides a visual representation of the investor documentation workflow and key regulatory control points.
 
 This flowchart was created for portfolio demonstration purposes.  
-The visual layout was prepared using **Canva**.
 
-![Construction Permitting Workflow](https://raw.githubusercontent.com/Olivera-Tabajica/Technical-writing-portfolio/main/Flowchart-%20Construction%20Documents.png)
+
+![Construction Permitting Workflow](https://raw.githubusercontent.com/Olivera-Tabajica/Technical-writing-portfolio/main/Flowchart%20portfolio.png)
+
 
 
 ---
