@@ -79,7 +79,7 @@ It highlights key process stages, operator actions, quality control points, and 
 ![Fiber Calendering Process – Infographic](https://raw.githubusercontent.com/Olivera-Tabajica/Technical-writing-portfolio/main/Infographics-%20Fiber%20Calendering%20Process.png)
 
 For a standalone visual documentation sample, see:
-[Fiber Calendering – Process Infographic](https://github.com/Olivera-Tabajica/Technical-writing-portfolio/wiki/Fiber-Calendering-Process-%E2%80%93-SOP)
+[Fiber Calendering – Process Infographic](https://github.com/Olivera-Tabajica/Technical-writing-portfolio/wiki/Fiber-Calendering-–-Process-Infographic)
 
 
 ---
